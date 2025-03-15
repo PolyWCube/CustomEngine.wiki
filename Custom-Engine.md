@@ -7,8 +7,8 @@ Build with:
 * **C++ Compiler** (`g++.exe`) - GCC 14.0.2
 
 # Version, log and roadmap
-* [v0.1-First Window](https://github.com/PolyWCube/CustomEngine/wiki/Log/v0_1-First-Window)
-* [v0.01-Initial](https://github.com/PolyWCube/CustomEngine/wiki/Log/v0_01-Initial)
+* [v0.1-First Window](https://github.com/PolyWCube/CustomEngine/wiki/v0_1-First-Window)
+* [v0.01-Initial](https://github.com/PolyWCube/CustomEngine/wiki/v0_01-Initial)
 
 # Something about this project
 **Custom Engine** is the **open-source application engine** that I developed during my free time. As it continuously develops, I will try to add new features and as well as maintain the project.
