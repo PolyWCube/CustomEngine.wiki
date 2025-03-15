@@ -1,1 +1,1 @@
-![Logo - BG](https://github.com/user-attachments/assets/8198165c-24e3-43da-b3f7-5fdf9be36928) PWC
+Copyright (c) 2025 CUSTOM (the "Organization") - PolyWCube/PWC (the "Author"). All rights reserved.
